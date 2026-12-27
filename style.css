@@ -285,6 +285,10 @@ a:hover { color: var(--accent-hi); text-decoration-color: var(--accent-hi); }
   margin: 0 0 var(--gap-xs);
 }
 .cell p { font-size: var(--t-small); color: var(--ink-muted); margin: 0; }
+/* Headlines are links; the rule under them appears on hover or focus. */
+.lead__head a, .cell h3 a { text-decoration: none; }
+.lead__head a:hover, .cell h3 a:hover,
+.lead__head a:focus-visible, .cell h3 a:focus-visible { text-decoration: underline; }
 
 /* The meeting calendar, which was being crammed into one prose sentence. */
 .week {
